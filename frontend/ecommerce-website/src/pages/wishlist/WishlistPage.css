@@ -1,0 +1,135 @@
+.wishlist-page {
+    padding: 100px 40px 40px;
+    min-height: 100vh;
+    background-color: #f5f7f5;
+}
+
+.wishlist-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: rgb(8, 79, 45);
+    margin-bottom: 30px;
+}
+
+.empty-wishlist {
+    text-align: center;
+    margin-top: 100px;
+    color: #777;
+}
+
+.empty-wishlist h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.empty-wishlist p {
+    font-size: 18px;
+}
+
+.wishlist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.wishlist-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.wishlist-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.wishlist-image-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.wishlist-image {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.wishlist-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #222;
+    min-height: 50px;
+    margin-bottom: 10px;
+}
+
+.wishlist-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: rgb(8, 79, 45);
+    margin-bottom: 20px;
+}
+
+.wishlist-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.move-cart-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: rgb(8, 79, 45);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.move-cart-btn:hover {
+    background: rgb(11, 105, 59);
+}
+
+.remove-btn {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid rgb(8, 79, 45);
+    border-radius: 8px;
+    background: white;
+    color: rgb(8, 79, 45);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    background: rgb(8, 79, 45);
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    .wishlist-page {
+        padding: 90px 20px 20px;
+    }
+
+    .wishlist-title {
+        font-size: 26px;
+        text-align: center;
+    }
+
+    .wishlist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wishlist-image {
+        width: 160px;
+        height: 160px;
+    }
+}
